@@ -101,7 +101,7 @@ Mit Hilfe des Hash-Rechners kann eine gültige Antwort *berechnet* werden. Dabei
 Der Hash-Rechnet kann auch direkt aus der Übersicht der *Eingaben* über das Raute-Symbol oben rechts geöffnet werden.
 
 
-Im folgenden Beispiel wird eine Antwort mit dem Hash 3456 benötigt. Im Hash-Rechner wurde eingestellt, dass nur Zahlen benutzt werden sollen, die Antwort maximal 5 Zeichen lang sein soll und maximal 10 passende Antworten angegeben werden sollen.
+Im folgenden Beispiel wird eine Antwort mit dem Hash 3456 benötigt. Im Hash-Rechner wurde eingestellt, dass nur Zahlen benutzt werden sollen, die Antwort maximal 5 Zeichen lang sein soll und maximal 10 passende Antworten ausgegeben werden sollen.
 Wird dann der Hash berechnet, ergeben sich zwei Ergebnisse, die akzeptiert werden würden:
 
 <img src="https://github.com/andre0707/wIgHelper/blob/main/Wiki/img/cartridges10.png" width="400" alt="Hash-Rechner">
