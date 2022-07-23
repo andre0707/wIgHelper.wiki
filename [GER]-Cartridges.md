@@ -26,7 +26,7 @@ Hier werden alle Details zu der ausgewählten *Cartridge* angezeigt. Ist diese n
 <img src="https://github.com/andre0707/wIgHelper/blob/main/Wiki/img/cartridges02.png" width="400" alt="Detailansicht nicht analysiert">
 
 Die Analyse kann dann über das Schraubenschlüsselsymbol am oberen rechten Bildschirmrand gestartet werden.
-Während dem Analysevorgang wird auf den aktuellen Stand hingewiesen:
+Während des Analysevorgangs wird auf den aktuellen Stand hingewiesen:
 
 <img src="https://github.com/andre0707/wIgHelper/blob/main/Wiki/img/cartridges03.png" width="400" alt="Analyse läuft">
 
