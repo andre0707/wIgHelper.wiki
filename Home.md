@@ -5,4 +5,4 @@
 
 ## German
 
-* [Eigene Einträge](https://github.com/andre0707/wIgHelper/wiki)
+* [Eigene Einträge](https://github.com/andre0707/wIgHelper/wiki/%5BGER%5D-Eigene-Einträge)
