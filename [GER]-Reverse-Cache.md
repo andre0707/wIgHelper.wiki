@@ -16,7 +16,7 @@ Daraufhin öffnet sich das allgemeine *Teilen Menü*, dass die Aktion zur Umwand
 Fehler oder auch der Erfolgsfall werden per lokaler Mitteilung angezeigt. Damit diese auch direkt angezeigt werden können, sollten *Banner-Mitteilungen* für wIgHelper aktiviert werden. Dazu in der Einstellungen App wIgHelper auswählen und unter Mitteilungen *Banner* erlauben.
 
 
-Folgende Bilder zeigen die Action Extension:
+Folgende Bilder zeigen die Action Extension auf einer Beispielseite:
 
 <img src="https://github.com/andre0707/wIgHelper/blob/main/Wiki/img/reverseSolver01.png" width="400" alt="Popup-Menü">
 
