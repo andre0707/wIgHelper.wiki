@@ -69,7 +69,7 @@ Eingaben sind Nutzerinteraktionen während des Spiels. Der Nutzer muss z.B. eine
 Zonen sind Orte, die in der *Cartridge* vorkommen und die der Nutzer besuchen muss, um z.B. Ereignisse auszulösen.
 Manchmal sind Zonen nicht fest definiert, sondern ergeben sich erst aus dem Startort. In diesem Fall können sie hier nicht angezeigt werden. Hier werden nur fest vorgegebene Zonen aufgelistet. Das Finale eines Geocaches ist auch nicht immer als eigene Zone angelegt oder heißt *Finale*. Manchmal muss es aus Werten berechnet werden, oder die Finalkoordinaten werden nur als Text oder als Bild angezeigt.
 
-Neben einer Karte, in der alle ermittelten Zonen aufgelistet sind, werden sie auch mit Namen und Koordinaten aufgelistet. Die Koordinaten können auch direkt in die Zwischenablage kopiert werden.
+Neben einer Karte, auf der alle ermittelten Zonen eingezeichnet sind, werden sie auch mit Namen und Koordinaten aufgelistet. Die Koordinaten können auch direkt in die Zwischenablage kopiert werden.
 
 <img src="https://github.com/andre0707/wIgHelper/blob/main/Wiki/img/cartridges07.png" width="400" alt="Zonen">
 
