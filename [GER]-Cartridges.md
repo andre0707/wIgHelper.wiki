@@ -66,7 +66,7 @@ Eingaben sind Nutzerinteraktionen während des Spiels. Der Nutzer muss z.B. eine
 
 #### Zonen
 
-Zonen sind Orte, die in der Cartridge vorkommen und die der Nutzer besuchen muss, um z.B. Ereignisse auszulösen.
+Zonen sind Orte, die in der *Cartridge* vorkommen und die der Nutzer besuchen muss, um z.B. Ereignisse auszulösen.
 Manchmal sind Zonen nicht fest definiert, sondern ergeben sich erst aus dem Startort. In diesem Fall können sie hier nicht angezeigt werden. Hier werden nur fest vorgegebene Zonen aufgelistet. Das Finale eines Geocaches ist auch nicht immer als eigene Zone angelegt oder heißt *Finale*. Manchmal muss es aus Werten berechnet werden, oder die Finalkoordinaten werden nur als Text oder als Bild angezeigt.
 
 Neben einer Karte, in der alle ermittelten Zonen aufgelistet sind, werden sie auch mit Namen und Koordinaten aufgelistet. Die Koordinaten können auch direkt in die Zwischenablage kopiert werden.
@@ -79,7 +79,7 @@ Neben einer Karte, in der alle ermittelten Zonen aufgelistet sind, werden sie au
 
 Die letzte Kategorie umfasst alle Texte, die in der *Cartridge* benutzt werden. Die Liste aller Texte ist durchsuchbar und einzelne Texte können in die Zwischenablage kopiert werden.
 
-<img src="https://github.com/andre0707/wIgHelper/blob/main/Wiki/img/cartridges08.png" width="400" alt="Zonen">
+<img src="https://github.com/andre0707/wIgHelper/blob/main/Wiki/img/cartridges08.png" width="400" alt="Texte">
 
 
 
@@ -98,7 +98,7 @@ Generell wird Text in grün, Zahlen in violett, Booleans in rot und alles weiter
 Wie bereits im Kapitel *Eingaben* erwähnt, werden manchmal Antworten nur als Hash dargestellt. Ist dies der Fall, ist auch die eigentliche Antwort gar nicht mehr so relevant, sondern jede Zeichenfolge, die den passenden Hash liefert, wird dann als Eingabe akzeptiert.
 Mit Hilfe des Hash-Rechners kann eine gültige Antwort *berechnet* werden. Dabei werden alle Kombinationen ausprobiert, bis eine passende Kombination gefunden wurde, die den benötigten Hash liefert.
 
-Der Hash-Rechnet kann auch direkt aus der Übersicht der *Eingbaen* über das Raute-Symbol oben rechts geöffnet werden.
+Der Hash-Rechnet kann auch direkt aus der Übersicht der *Eingaben* über das Raute-Symbol oben rechts geöffnet werden.
 
 
 Im folgenden Beispiel wird eine Antwort mit dem Hash 3456 benötigt. Im Hash-Rechner wurde eingestellt, dass nur Zahlen benutzt werden sollen, die Antwort maximal 5 Zeichen lang sein soll und maximal 10 passende Antworten angegeben werden sollen.
