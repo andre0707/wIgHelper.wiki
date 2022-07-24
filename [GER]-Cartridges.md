@@ -98,7 +98,7 @@ Generell wird Text in grün, Zahlen in violett, Booleans in rot und alles weiter
 Wie bereits im Kapitel *Eingaben* erwähnt, werden manchmal Antworten nur als Hash dargestellt. Ist dies der Fall, ist auch die eigentliche Antwort gar nicht mehr so relevant, sondern jede Zeichenfolge, die den passenden Hash liefert, wird dann als Eingabe akzeptiert.
 Mit Hilfe des Hash-Rechners kann eine gültige Antwort *berechnet* werden. Dabei werden alle Kombinationen ausprobiert, bis eine passende Kombination gefunden wurde, die den benötigten Hash liefert.
 
-Der Hash-Rechnet kann auch direkt aus der Übersicht der *Eingaben* über das Raute-Symbol oben rechts geöffnet werden.
+Der Hash-Rechner kann auch direkt aus der Übersicht der *Eingaben* über das Raute-Symbol oben rechts geöffnet werden.
 
 
 Im folgenden Beispiel wird eine Antwort mit dem Hash 3456 benötigt. Im Hash-Rechner wurde eingestellt, dass nur Zahlen benutzt werden sollen, die Antwort maximal 5 Zeichen lang sein soll und maximal 10 passende Antworten ausgegeben werden sollen.
